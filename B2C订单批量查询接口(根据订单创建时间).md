@@ -1,3 +1,4 @@
+#定义
 方法 :  pageQueryTradeAll
 
 ApiGroup: shennong
@@ -8,7 +9,7 @@ ApiGroup: shennong
 
  
 
-接口说明:
+##接口说明:
 
      时间范围:  只能查93天之内的订单 , 开始和结束时间间隔不能超过7天 
 
