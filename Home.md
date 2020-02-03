@@ -1,6 +1,3 @@
-Welcome to the jk-mc-thirdpart wiki!
 
+请使用新版文档地址:http://www.jk.cn/titania/
 
-商品相关接口
-
-订单相关接口
